@@ -3,7 +3,7 @@
 <h2 dir='rtl' align='right'> به ویکی CFW-BOT خوش آمدید!</h2>
 
 
-[آموزش فارسی](https://github.com/2ri4eUI/CFW-BOT/wiki/Farsi)
+[آموزش فارسی](https://github.com/2ri4eUI/CFW-BOT/wiki/%D9%81%D8%A7%D8%B1%D8%B3%DB%8C)
 
 [ٍEnglish](https://github.com/2ri4eUI/CFW-BOT/wiki/English)
 
