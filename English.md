@@ -77,6 +77,12 @@ it will use a list of ips that provided in text file URL to create configuration
 it works dynamically, so any change you made in IP_API , it will going to reflect on your subscription content.
 in this way if list of ip in your IP_API link get blocks, you just need to change the content of your text file and update the subcription in client app.
 
+## `🌐Worker Subdomain🌐`
+here you can see your current Cloudflare account subdomain. and it have a button `✏️ Change Subdomain` that direct you to cloudflare page where you can change it.
+
+## `📊 Workers Status`
+it redirect you to Worker-Pages Overview page where you can see your daily request of each worker and total request that you still have.
+
 ## `📁CF Proxies`
 in recent update (`0.03`)
 i added a new function (`📁CF Proxies`) to makes creating user faster
