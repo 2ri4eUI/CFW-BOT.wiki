@@ -63,6 +63,7 @@ for each user have these options:
 - `🔲QR` : it will generate QR of Tls and NoTls Configs
 - `🆕 New Proxy` : you can set a new proxy for each user
 - `🔄 Redeploy` : you can redeploy your worker to use your new proxy setting.
+- `🔧 Worker Status` : this redirect you to page of selected worker on cloudflare.
 
 ## IP_API or `📋Subscriptions ips`
 ![image](https://github.com/2ri4eUI/CFW-BOT/assets/139592104/c69f6ca1-cfe2-4a54-a488-45e73016474d)
